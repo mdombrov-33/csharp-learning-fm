@@ -1,0 +1,14 @@
+D:\Projects_Windows\MyFirstSharpApp\bin\Debug\net9.0\MyFirstSharpApp.exe
+D:\Projects_Windows\MyFirstSharpApp\bin\Debug\net9.0\MyFirstSharpApp.deps.json
+D:\Projects_Windows\MyFirstSharpApp\bin\Debug\net9.0\MyFirstSharpApp.runtimeconfig.json
+D:\Projects_Windows\MyFirstSharpApp\bin\Debug\net9.0\MyFirstSharpApp.dll
+D:\Projects_Windows\MyFirstSharpApp\bin\Debug\net9.0\MyFirstSharpApp.pdb
+D:\Projects_Windows\MyFirstSharpApp\obj\Debug\net9.0\MyFirstSharpApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects_Windows\MyFirstSharpApp\obj\Debug\net9.0\MyFirstSharpApp.AssemblyInfoInputs.cache
+D:\Projects_Windows\MyFirstSharpApp\obj\Debug\net9.0\MyFirstSharpApp.AssemblyInfo.cs
+D:\Projects_Windows\MyFirstSharpApp\obj\Debug\net9.0\MyFirstSharpApp.csproj.CoreCompileInputs.cache
+D:\Projects_Windows\MyFirstSharpApp\obj\Debug\net9.0\MyFirstSharpApp.dll
+D:\Projects_Windows\MyFirstSharpApp\obj\Debug\net9.0\refint\MyFirstSharpApp.dll
+D:\Projects_Windows\MyFirstSharpApp\obj\Debug\net9.0\MyFirstSharpApp.pdb
+D:\Projects_Windows\MyFirstSharpApp\obj\Debug\net9.0\MyFirstSharpApp.genruntimeconfig.cache
+D:\Projects_Windows\MyFirstSharpApp\obj\Debug\net9.0\ref\MyFirstSharpApp.dll
